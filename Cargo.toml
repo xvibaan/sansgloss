@@ -1,0 +1,12 @@
+[package]
+name = "sansgloss"
+version = "0.1.0"
+edition = "2021"
+description = "Scan frontend and admin UI code for generic AI-design defaults, in Rust"
+license = "MIT"
+
+[dependencies]
+regex = "1"
+
+[profile.release]
+opt-level = 3
