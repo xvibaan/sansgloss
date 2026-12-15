@@ -1,4 +1,4 @@
-# sansgloss
+# sansgloss — Rust Scanner That Detects AI-Generated-Looking UI
 
 **Find the patterns that make a website or admin panel look
 AI-generated, then rebuild it around a real design decision.**
@@ -205,3 +205,15 @@ sansgloss was written from scratch by ViBAAN. The idea and the tell
 catalogue were inspired by the MIT-licensed
 [avoid-ai-design](https://github.com/funboy322/avoid-ai-design) skill
 by ungspirit; no code or text was copied from it.
+
+
+## More open-source projects by ViBAAN
+
+- [HostCode](https://github.com/xvibaan/hostcode) — native Rust code editor, no Electron, zero telemetry
+- [HostNavik](https://github.com/xvibaan/hostnavik) — Rust headless AI browser without Chromium
+- [apikhoj](https://github.com/xvibaan/apikhoj) — offline Rust CLI to search public APIs
+- [kerfwell](https://github.com/xvibaan/kerfwell) — design-polish skill + Rust UI checker
+- [RozgarAI](https://github.com/xvibaan/rozgarai) — self-earning agent experiment, paper mode only
+- [HOST AI Hinglish Model](https://github.com/xvibaan/host-ai-hinglish-model) — small offline Hinglish LLM experiment
+
+Built in the open as part of HOST AI. Honest status over hype: if a project is staging, paper-mode, or not production-ready, its README says so.
