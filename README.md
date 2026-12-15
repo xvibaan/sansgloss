@@ -23,6 +23,12 @@ model made the page. Judge the **stack** — the number of distinct
 tells in one file — not a single hit. Six or more distinct tells in
 one file reads as a template.
 
+## Status
+
+- **Free listing, traction stage:** sansgloss is currently offered free while it gathers real-world feedback. It is early — useful today, but not yet proven at scale, and no paid tier is being claimed.
+- **Licence:** MIT (see `LICENSE`).
+- A clean scan is a floor, not a verdict: the scanner reads code, not pixels (see [Limitations](#limitations)).
+
 ## What it catches
 
 [CATALOG.md](CATALOG.md) lists **90 tells**, grouped by second-order
